@@ -1,6 +1,6 @@
 ### Hi, I'm Muhammad Sami 👋
 
-**Experienced CTO & VP of Technology | Passionate Software Engineer | Full-Stack Engineer | DevOps and Database Expert**
+**Senior Full Stack Engineer | Data Engineer | DevOps and Database Expert | Fractional CTO**
 
 With over 10 years of experience in Software Engineering, Solution Architecture, and executive roles such as Head of Engineering, VP of Technology, and CTO, I've honed my expertise in Engineering, Infrastructure, DevOps, and Information Security. I specialize in developing and scaling tech products for public companies, managing teams of 100+ tech staff, and consistently delivering successful projects — including SOC and GDPR implementation.
 
